@@ -1,7 +1,7 @@
 # AGENTS.md — Kataglyphis profile
 
 The GitHub profile page: `README.md` is what github.com/Kataglyphis shows. The
-[family rules](third_party/ANTfrastructure/AGENTS.md#rules-for-every-family-repository) apply: reuse
+[family rules](https://github.com/Kataglyphis/ANTfrastructure/blob/develop/AGENTS.md#rules-for-every-family-repository) apply: reuse
 the hub first, comment only the why, search with `rg`, open pull requests against `develop`.
 
 - Keep the README a profile for visitors: who the owner is, featured projects, contact. Procedures
