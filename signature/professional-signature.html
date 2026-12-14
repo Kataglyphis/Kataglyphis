@@ -37,6 +37,7 @@
     <label>GitHub user<input id="f_gh" value="Kataglyphis"></label>
     <label>LinkedIn handle (optional)<input id="f_li" placeholder="jonas-heinle"></label>
     <label>YouTube handle<input id="f_yt" value="@jotrockenmitlocken"></label>
+    <label>X / Twitter handle<input id="f_x" value="@Cataglyphis_"></label>
   </div>
 
   <div id="warn"><b>Logo could not be loaded from GitHub:</b> this is a local preview. Check that <code>images/logo-chip-128.png</code> exists on the <code>develop</code> branch of <code>Kataglyphis/kataglyphis</code>, then reload this page before copying.</div>
@@ -58,7 +59,7 @@ function a(href, text, color){ return '<a href="'+esc(href)+'" style="color:'+co
 var SANS = "font-family:Roboto,'Segoe UI',Helvetica,Arial,sans-serif;";
 var MONO = "font-family:'JetBrains Mono',Consolas,'Courier New',monospace;";
 function render(){
-  var d = { name:v('f_name'), role:v('f_role'), spec:v('f_spec'), loc:v('f_loc'), email:v('f_email'), phone:v('f_phone'), web:v('f_web'), gh:v('f_gh'), li:v('f_li'), yt:v('f_yt').replace(/^@/,'') };
+  var d = { name:v('f_name'), role:v('f_role'), spec:v('f_spec'), loc:v('f_loc'), email:v('f_email'), phone:v('f_phone'), web:v('f_web'), gh:v('f_gh'), li:v('f_li'), yt:v('f_yt').replace(/^@/,''), x:v('f_x').replace(/^@/,'') };
   var sep = ' <span style="color:#afb8c1;">&nbsp;|&nbsp;</span> ';
   var c1 = [];
   if(d.email) c1.push(a('mailto:'+d.email, d.email, '#424a53'));
@@ -68,6 +69,7 @@ function render(){
   if(d.gh)  c2.push(a('https://github.com/'+d.gh, 'GitHub', '#1a7f37'));
   if(d.li)  c2.push(a('https://www.linkedin.com/in/'+d.li, 'LinkedIn', '#1a7f37'));
   if(d.yt)  c2.push(a('https://www.youtube.com/@'+d.yt, 'YouTube', '#1a7f37'));
+  if(d.x)   c2.push(a('https://x.com/'+d.x, 'X', '#1a7f37'));
   var html =
   '<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;'+SANS+'font-size:13px;line-height:1.55;">'+
    '<tr>'+

@@ -17,7 +17,7 @@ Gmail keeps the formatting because the signature is pasted as rich text.
 
 - **Email-safe HTML:** a two-cell `<table>` layout with inline styles only. Gmail strips `<style>` blocks and classes from signatures.
 - **Font stacks:** Roboto / Segoe UI / Helvetica / Arial for text, JetBrains Mono / Consolas / Courier New for the tagline.
-- **Links:** `mailto:` for email, `tel:` for phone, `https://` for website, GitHub, LinkedIn and YouTube.
+- **Links:** `mailto:` for email, `tel:` for phone, `https://` for website, GitHub, LinkedIn, YouTube and X.
 - **Logo:** loaded from
   `https://raw.githubusercontent.com/Kataglyphis/kataglyphis/develop/images/logo-chip-128.png`.
   Do not move or rename this file, or the logo disappears from every email already sent.
