@@ -1,0 +1,12 @@
+{
+  "featured": [
+    {
+      "repo": "OmniAccelerANT",
+      "image": "images/web-app.png",
+      "demo": "https://kataglyphisinferenceengine.jonasheinle.de/app/"
+    },
+    { "repo": "BeschleunigerBallett", "image": "images/logo.png" },
+    { "repo": "ANTfrastructure", "image": "images/logo.png" },
+    { "repo": "WebDavClient", "image": "images/logo.png" }
+  ]
+}
