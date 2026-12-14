@@ -67,6 +67,9 @@ Contributors follow the [reuse rule](AGENTS.md) before adding local tooling.
 
 ## 📫 Connect With Me
 
+These links, my role and my skills live in [`profile/`](profile/README.md), which my other
+repositories and my website read.
+
 | Platform | Link |
 |----------|------|
 | 🌍 **Website** | [jonasheinle.de][1] |
