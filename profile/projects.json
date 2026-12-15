@@ -7,7 +7,7 @@
     },
     {
       "repo": "BeschleunigerBallett",
-      "image": "images/logo.png",
+      "image": "images/webgpu-editor.webp",
       "demo": "https://beschleunigerballette.jonasheinle.de/webgpu_demo.html"
     },
     { "repo": "ANTfrastructure", "image": "images/logo.png" },
