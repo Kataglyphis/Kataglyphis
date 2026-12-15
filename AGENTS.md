@@ -11,3 +11,8 @@ behavior changes in ANTfrastructure first. Use `scripts/renovate-local.sh` for
 dependency and direct-submodule updates.
 
 Prefer local runs: [how](https://github.com/Kataglyphis/ANTfrastructure/blob/develop/docs/consumer-image-contract.md#run-it-locally-first).
+
+`profile/` is the one source of the owner's personal details: `profile.json`, the photo and the
+skills per language ([profile/README.md](profile/README.md)). Other repositories read them from
+here; do not copy them elsewhere. The README's contact table shows the same links as
+`profile.json`: change both together.
