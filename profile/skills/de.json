@@ -9,7 +9,7 @@
     "Web Frameworks und Technologien (Grundwissen und persönliche Erfahrung in Projekten)": ["jQuery", "Express"],
     "Web Frameworks und Technologien (Grundwissen)": ["Django", "Angular"],
     "Betriebssysteme (häufig im Einsatz)": ["Windows", "Linux (hauptsächlich verschiedene Debian Derivative)"],
-    "Andere Frameworks and Bibliotheken": [".NET", "Spring", "NumPy", "Pandas", "TensorFlow", "Flutter", "Scikit-learn", "Torch/PyTorch", "Qt", "Keras", "Matplotlib"],
+    "Andere Frameworks und Bibliotheken": [".NET", "Spring", "NumPy", "Pandas", "TensorFlow", "Flutter", "Scikit-learn", "Torch/PyTorch", "Qt", "Keras", "Matplotlib"],
     "APIs": ["Vulkan","OpenGL"],
     "IDEs": ["Visual Studio (Code)", "Eclipse", "IntelliJ"],
     "Andere Werkzeuge":["Git","Unity 3D", "npm", "Docker", "Raspberry Pi", "Jupyter"],
