@@ -8,7 +8,7 @@ a copy. Licence files still name the owner as copyright holder.
 | `profile.json` | Name, role, location, business email, website, quotation, links |
 | `photo.jpg` | The portrait |
 | `skills/de.json`, `skills/en.json`, `skills/fr.json` | Skills per language: a heading, then a list of items |
-| `projects.json` | The featured projects, in order: the repository, an image path in that repository, and a live demo if there is one |
+| `projects.json` | The featured projects, in order: the repository, an image path in that repository, and a live demo if there is one; and `skills`, the projects behind a skill |
 
 Paths in `profile.json` are relative to this repository's root. A consumer that mounts it as a
 submodule at `third_party/Kataglyphis` prefixes them with that folder.
@@ -16,6 +16,15 @@ submodule at `third_party/Kataglyphis` prefixes them with that folder.
 `links` maps a display name to a full `https://` URL, in the order to show them.
 
 The README's "Featured Projects" list shows the same repositories as `projects.json`: change both together.
+
+## Linking a skill to projects
+
+The website shows the projects behind a skill when a visitor points at it. It finds most of them by itself. A
+repository belongs to a skill when one of its GitHub topics names it, or when a noticeable part of its code is in that
+language. So a new Rust project appears under Rust, and the topic `docker` adds a project to Docker.
+
+`skills` in `projects.json` is for what GitHub cannot tell, such as NumPy or Raspberry Pi. Its keys are the names from
+`skills/en.json` without the part in brackets. A skill listed there shows exactly its list, in that order.
 
 ## Using it
 

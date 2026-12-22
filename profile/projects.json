@@ -12,5 +12,24 @@
     },
     { "repo": "ANTfrastructure", "image": "images/logo.png" },
     { "repo": "WebDavClient", "image": "images/logo.png" }
-  ]
+  ],
+  "skills": {
+    "GLSL": ["GraphicEngine", "GPUCollisionDetectionWithAS", "jotrockenmitlocken"],
+    "C": ["ANTfrastructure", "AccelerANTgine"],
+    "HTML": ["DocumANTation", "jotrockenmitlocken"],
+    "CSS": ["DocumANTation", "jotrockenmitlocken"],
+    "SQLite": ["ANThology", "OmniAccelerANT", "OrchestrANT"],
+    "Windows": ["ANTfrastructure", "OmniAccelerANT"],
+    ".NET": ["Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "NumPy": ["OrchestrANT", "ModelANT", "MachineLearningAlgorithms"],
+    "Pandas": ["Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "Scikit-learn": ["MachineLearningAlgorithms", "Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "Torch/PyTorch": ["OrchestrANT", "ModelANT", "Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "Keras": ["MachineLearningAlgorithms"],
+    "Matplotlib": ["MachineLearningAlgorithms", "OrchestrANT", "Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "Vulkan": ["BeschleunigerBallett", "GPUCollisionDetectionWithAS", "VulkanComputeAdventure"],
+    "Unity 3D": ["Designing-User-adaptive-Content-for-Mixed-Reality-Using-Eye-and-Hand-Tracking"],
+    "Raspberry Pi": ["OmniAccelerANT"],
+    "Jupyter": ["MachineLearningAlgorithms"]
+  }
 }
