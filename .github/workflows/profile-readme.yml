@@ -1,7 +1,6 @@
 name: Linux x64 · README from profile
 
-# A pull request must bring the matching README. A direct push to develop, such as an edit on
-# github.com, gets it committed.
+# A push is not checked but fixed: an edit on github.com cannot run the script.
 on:
   push:
     branches: [develop]
