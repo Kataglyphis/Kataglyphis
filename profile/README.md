@@ -20,7 +20,8 @@ submodule at `third_party/Kataglyphis` prefixes them with that folder.
 The front page's header, skills, featured projects, interests and contact links are generated from these files
 (skills and interests from `skills/en.json`). After a change here, run `python3 scripts/render_readme.py` and commit
 both. CI fails a pull request whose README does not match, and updates the README itself after a direct push to
-`develop`. Text outside the `<!-- profile:… -->` markers is written by hand. The licence groups are left out.
+`develop`. A featured project
+with a `demo` is shown with its picture. Text outside the `<!-- profile:… -->` markers is written by hand. The licence groups are left out.
 
 ## Linking a skill to projects
 

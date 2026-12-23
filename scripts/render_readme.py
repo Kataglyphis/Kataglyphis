@@ -37,13 +37,27 @@ def skills(groups):
     return "\n".join(["| Area | Skills |", "| --- | --- |", *rows])
 
 
+def card(project):
+    """A table cell: the picture opens the demo."""
+    repo, demo = project["repo"], project["demo"]
+    image = f"{GITHUB}/{repo}/raw/develop/{project['image']}"
+    return (
+        f'<td width="50%" valign="top"><a href="{demo}"><img src="{image}" alt="Screenshot of {repo}"></a><br>'
+        f'{project["emoji"]} <a href="{GITHUB}/{repo}"><b>{repo}</b></a> · <a href="{demo}">Live demo</a><br>'
+        f"{project['summary']}</td>"
+    )
+
+
 def projects(featured):
-    lines = []
-    for project in featured:
-        demo = f" [Live demo]({project['demo']})" if "demo" in project else ""
-        repo = project["repo"]
-        lines.append(f"- {project['emoji']} [**{repo}**]({GITHUB}/{repo}) — {project['summary']}{demo}")
-    return "\n".join(lines)
+    """Projects with a demo as pictures, two in a row, the others as a list."""
+    cards = [card(project) for project in featured if "demo" in project]
+    rows = [f"<tr>\n{'\n'.join(cards[i : i + 2])}\n</tr>" for i in range(0, len(cards), 2)]
+    bullets = [
+        f"- {project['emoji']} [**{project['repo']}**]({GITHUB}/{project['repo']}) — {project['summary']}"
+        for project in featured
+        if "demo" not in project
+    ]
+    return "\n".join(["<table>", *rows, "</table>", "", *bullets])
 
 
 def interests(groups):
@@ -52,6 +66,7 @@ def interests(groups):
 
 def contact(profile):
     links = {"Website": profile["website"], **profile["links"]}
+    del links["GitHub"]  # The reader is already there.
     return " · ".join(f"[{name}]({url})" for name, url in links.items())
 
 

@@ -8,7 +8,7 @@ See [the hub adoption guide](third_party/ANTfrastructure/docs/adopting-in-a-new-
 The scripts under `scripts/lib/` are bootstrap copies needed before the submodule
 is available. Keep them synchronized with the hub's declared templates; make
 behavior changes in ANTfrastructure first. Use `scripts/renovate-local.sh` for
-dependency and direct-submodule updates.
+dependency and direct-submodule updates ([how](docs/dependency-updates.md)).
 
 Prefer local runs: [how](https://github.com/Kataglyphis/ANTfrastructure/blob/develop/docs/consumer-image-contract.md#run-it-locally-first).
 
