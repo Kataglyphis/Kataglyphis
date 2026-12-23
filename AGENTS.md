@@ -14,5 +14,5 @@ Prefer local runs: [how](https://github.com/Kataglyphis/ANTfrastructure/blob/dev
 
 `profile/` is the one source of the owner's personal details: `profile.json`, the photo and the
 skills per language ([profile/README.md](profile/README.md)). Other repositories read them from
-here; do not copy them elsewhere. The README's contact table shows the same links as
-`profile.json`: change both together.
+here; do not copy them elsewhere. The README's `<!-- profile:… -->` sections are generated from it:
+never edit them by hand, change `profile/` and run `python3 scripts/render_readme.py`.

@@ -8,14 +8,19 @@ a copy. Licence files still name the owner as copyright holder.
 | `profile.json` | Name, role, location, business email, website, quotation, links |
 | `photo.jpg` | The portrait |
 | `skills/de.json`, `skills/en.json`, `skills/fr.json` | Skills per language: a heading, then a list of items |
-| `projects.json` | The featured projects, in order: the repository, an image path in that repository, and a live demo if there is one; and `skills`, the projects behind a skill |
+| `projects.json` | The featured projects, in order: the repository, an emoji and a one-line summary for the README, an image path in that repository, and a live demo if there is one; and `skills`, the projects behind a skill |
 
 Paths in `profile.json` are relative to this repository's root. A consumer that mounts it as a
 submodule at `third_party/Kataglyphis` prefixes them with that folder.
 
 `links` maps a display name to a full `https://` URL, in the order to show them.
 
-The README's "Featured Projects" list shows the same repositories as `projects.json`: change both together.
+## The README
+
+The front page's header, skills, featured projects, interests and contact links are generated from these files
+(skills and interests from `skills/en.json`). After a change here, run `python3 scripts/render_readme.py` and commit
+both. CI fails a pull request whose README does not match, and updates the README itself after a direct push to
+`develop`. Text outside the `<!-- profile:… -->` markers is written by hand. The licence groups are left out.
 
 ## Linking a skill to projects
 
