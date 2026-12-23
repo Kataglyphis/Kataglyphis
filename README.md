@@ -1,3 +1,4 @@
+<!-- The "profile:" sections are generated: change profile/, see profile/README.md. -->
 <div align="center">
   <a href="https://jonasheinle.de">
     <img src="images/logo.svg" alt="Kataglyphis logo: a desert ant on a green badge" width="200" />
@@ -12,30 +13,41 @@
 > »As soon as it works, no-one calls it AI anymore.« (John McCarthy)
 <!-- /profile:header -->
 
-**Open-Source Tinkerer** · Building lightweight, reusable apps and tools — on and off stage.
+Building lightweight, reusable apps and tools — on and off stage.
 
 ## 🎯 About me
 
-I'm an AI developer who bridges engineering and performance.  
-I build cross-platform apps, native backends, and developer tools.
+I build cross-platform AI apps, native backends and developer tools, from the Flutter UI down to the
+Rust and C++ core and the CI that ships them.
 
-| 🌐 | What I offer |
-|---|---|
-| **Frontend** | Flutter/Dart web + native apps (responsive, portable), React |
-| **Backend** | Rust, C++, Python for inference & realtime pipelines |
-| **Server** | Nginx |
-| **DevOps** | CI/CD, reproducible builds, Docker, multi-platform tooling |
+## 📌 Featured Projects
 
-## 🛠️ Tech Stack
+<!-- profile:projects -->
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://kataglyphisinferenceengine.jonasheinle.de/app/"><img src="https://github.com/Kataglyphis/OmniAccelerANT/raw/develop/images/web-app.png" alt="Screenshot of OmniAccelerANT"></a><br>🎨 <a href="https://github.com/Kataglyphis/OmniAccelerANT"><b>OmniAccelerANT</b></a> · <a href="https://kataglyphisinferenceengine.jonasheinle.de/app/">Live demo</a><br>AI inference in one app for Windows, Linux, Android and the web: a Flutter UI on a Rust/C++ core with GStreamer camera pipelines. The web demo runs its models on your own device.</td>
+<td width="50%" valign="top"><a href="https://beschleunigerballette.jonasheinle.de/webgpu_demo.html"><img src="https://github.com/Kataglyphis/BeschleunigerBallett/raw/develop/images/webgpu-editor.webp" alt="Screenshot of BeschleunigerBallett"></a><br>🚀 <a href="https://github.com/Kataglyphis/BeschleunigerBallett"><b>BeschleunigerBallett</b></a> · <a href="https://beschleunigerballette.jonasheinle.de/webgpu_demo.html">Live demo</a><br>A Vulkan renderer in C++23 modules with ray and path tracing, PBR and a built-in editor. Its Rust WebGPU sibling path traces right in your browser.</td>
+</tr>
+</table>
 
-```
-Frontend     →  Flutter · Dart · WebAssembly · React
-Backend      →  Rust · C++ · Python
-Multimedia   →  GStreamer · ONNX · ffmpeg
-Infrastructure →  Containerd · CICD · CMake · Linux/WSL
-```
+- 🐳 [**ANTfrastructure**](https://github.com/Kataglyphis/ANTfrastructure) — The build images, CI workflows and quality gates behind all my repositories, for x64, arm64 and riscv64.
+- 🐈 [**WebDavClient**](https://github.com/Kataglyphis/WebDavClient) — A Python package that downloads whole folders from Nextcloud, a NAS or any other WebDAV storage, with wheels for Linux and Windows.
+<!-- /profile:projects -->
 
-## 🧠 Skills
+👉 **[More projects on GitHub →](https://github.com/Kataglyphis?tab=repositories)** ·
+**[How they fit together →](https://github.com/Kataglyphis/ANTfrastructure/blob/develop/docs/repository-family.md)**
+
+## 🛠️ What I work with
+
+| Area | Tools |
+| --- | --- |
+| **Frontend** | Flutter · Dart · WebAssembly · React |
+| **Backend and inference** | Rust · C++ · Python · ONNX |
+| **Multimedia** | GStreamer · ffmpeg |
+| **Infrastructure** | Docker · containerd · CI/CD · CMake · Nginx · Linux/WSL |
+
+<details>
+<summary><b>Show all skills</b></summary>
 
 <!-- profile:skills -->
 | Area | Skills |
@@ -51,18 +63,7 @@ Infrastructure →  Containerd · CICD · CMake · Linux/WSL
 | **Other tools** | Git · Unity 3D · npm · Docker · Raspberry Pi · Jupyter |
 <!-- /profile:skills -->
 
-## 📌 Featured Projects
-
-<!-- profile:projects -->
-- 🎨 [**OmniAccelerANT**](https://github.com/Kataglyphis/OmniAccelerANT) — Inference app for Linux, Windows, Android and web. [Live demo](https://kataglyphisinferenceengine.jonasheinle.de/app/)
-- 🚀 [**BeschleunigerBallett**](https://github.com/Kataglyphis/BeschleunigerBallett) — C++23/Vulkan acceleration playground. [Live demo](https://beschleunigerballette.jonasheinle.de/webgpu_demo.html)
-- 🐳 [**ANTfrastructure**](https://github.com/Kataglyphis/ANTfrastructure) — Multi-arch images and shared CI tools.
-- 🐈 [**WebDavClient**](https://github.com/Kataglyphis/WebDavClient) — WebDAV downloads for CI and developer tools.
-<!-- /profile:projects -->
-
-👉 **[More projects on GitHub →][2]**
-
-How all my repositories fit together: **[the map →][10]**
+</details>
 
 ## 🔍 Looking For
 
@@ -71,12 +72,8 @@ How all my repositories fit together: **[the map →][10]**
 
 ## 📫 Connect With Me
 
-My details, skills, projects and interests live in [`profile/`](profile/README.md). This page, my
-other repositories and my website read them from there. For maintainers:
-[dependency updates](docs/dependency-updates.md).
-
 <!-- profile:contact -->
-[Website](https://jonasheinle.de) · [GitHub](https://www.github.com/Kataglyphis/) · [LinkedIn](https://www.linkedin.com/in/jonas-heinle-0b2a301a0/) · [Stack Overflow](https://stackoverflow.com/users/7099847) · [YouTube](https://www.youtube.com/channel/UC3LZiH4sZzzaVBCUV8knYeg) · [X](https://www.twitter.com/Cataglyphis_) · [Instagram](https://www.instagram.com/jotrockenmitlocken) · [Facebook](https://www.facebook.com/jonas.heinle/) · [PayPal](https://www.paypal.me/JonasHeinle)
+[Website](https://jonasheinle.de) · [LinkedIn](https://www.linkedin.com/in/jonas-heinle-0b2a301a0/) · [Stack Overflow](https://stackoverflow.com/users/7099847) · [YouTube](https://www.youtube.com/channel/UC3LZiH4sZzzaVBCUV8knYeg) · [X](https://www.twitter.com/Cataglyphis_) · [Instagram](https://www.instagram.com/jotrockenmitlocken) · [Facebook](https://www.facebook.com/jonas.heinle/) · [PayPal](https://www.paypal.me/JonasHeinle)
 <!-- /profile:contact -->
 
 ## 🎸 Interests
@@ -85,8 +82,5 @@ other repositories and my website read them from there. For maintainers:
 - **Hobbies:** Powerbuilding · Guitar · Politics · Philosophy
 - **Languages:** German native speaker · Schwäbisch · English level B2 · French level B1 · Latin
 <!-- /profile:interests -->
-- 🏋️ Gym enthusiast — my reset button between sprints and debugging sessions
-- 🐱 Cat person — petting cats is my favorite way to decompress
 
-[2]: https://github.com/Kataglyphis
-[10]: https://github.com/Kataglyphis/ANTfrastructure/blob/develop/docs/repository-family.md
+🏋️ The gym is my reset button between sprints and debugging sessions. 🐱 Petting cats is my favorite way to decompress.

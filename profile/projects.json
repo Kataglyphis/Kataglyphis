@@ -3,27 +3,27 @@
     {
       "repo": "OmniAccelerANT",
       "emoji": "🎨",
-      "summary": "Inference app for Linux, Windows, Android and web.",
+      "summary": "AI inference in one app for Windows, Linux, Android and the web: a Flutter UI on a Rust/C++ core with GStreamer camera pipelines. The web demo runs its models on your own device.",
       "image": "images/web-app.png",
       "demo": "https://kataglyphisinferenceengine.jonasheinle.de/app/"
     },
     {
       "repo": "BeschleunigerBallett",
       "emoji": "🚀",
-      "summary": "C++23/Vulkan acceleration playground.",
+      "summary": "A Vulkan renderer in C++23 modules with ray and path tracing, PBR and a built-in editor. Its Rust WebGPU sibling path traces right in your browser.",
       "image": "images/webgpu-editor.webp",
       "demo": "https://beschleunigerballette.jonasheinle.de/webgpu_demo.html"
     },
     {
       "repo": "ANTfrastructure",
       "emoji": "🐳",
-      "summary": "Multi-arch images and shared CI tools.",
+      "summary": "The build images, CI workflows and quality gates behind all my repositories, for x64, arm64 and riscv64.",
       "image": "images/logo.png"
     },
     {
       "repo": "WebDavClient",
       "emoji": "🐈",
-      "summary": "WebDAV downloads for CI and developer tools.",
+      "summary": "A Python package that downloads whole folders from Nextcloud, a NAS or any other WebDAV storage, with wheels for Linux and Windows.",
       "image": "images/logo.png"
     }
   ],
