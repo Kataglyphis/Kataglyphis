@@ -2,16 +2,30 @@
   "featured": [
     {
       "repo": "OmniAccelerANT",
+      "emoji": "🎨",
+      "summary": "Inference app for Linux, Windows, Android and web.",
       "image": "images/web-app.png",
       "demo": "https://kataglyphisinferenceengine.jonasheinle.de/app/"
     },
     {
       "repo": "BeschleunigerBallett",
+      "emoji": "🚀",
+      "summary": "C++23/Vulkan acceleration playground.",
       "image": "images/webgpu-editor.webp",
       "demo": "https://beschleunigerballette.jonasheinle.de/webgpu_demo.html"
     },
-    { "repo": "ANTfrastructure", "image": "images/logo.png" },
-    { "repo": "WebDavClient", "image": "images/logo.png" }
+    {
+      "repo": "ANTfrastructure",
+      "emoji": "🐳",
+      "summary": "Multi-arch images and shared CI tools.",
+      "image": "images/logo.png"
+    },
+    {
+      "repo": "WebDavClient",
+      "emoji": "🐈",
+      "summary": "WebDAV downloads for CI and developer tools.",
+      "image": "images/logo.png"
+    }
   ],
   "skills": {
     "GLSL": ["GraphicEngine", "GPUCollisionDetectionWithAS", "jotrockenmitlocken"],
