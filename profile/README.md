@@ -36,7 +36,7 @@ language. So a new Rust project appears under Rust, and the topic `docker` adds 
 
 - **A Flutter app** adds the submodule, lists `third_party/Kataglyphis/profile/` and
   `third_party/Kataglyphis/profile/skills/` under `assets`, and loads `profile.json` at startup.
-  The website (`jotrockenmitlocken`) does this.
+  The website (`jotrockenmitlocken`) and OmniAccelerANT do this.
 - **A README** links to [the profile](../README.md#-connect-with-me) instead of copying contact
   details.
 
