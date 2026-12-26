@@ -1,5 +1,7 @@
 # Kataglyphis profile repository
 
+Follow the [rules for every family repository](https://github.com/Kataglyphis/ANTfrastructure/blob/develop/AGENTS.md#rules-for-every-family-repository).
+
 Before adding a Bash or PowerShell helper, workflow, or quality check, search this
 repository and `third_party/ANTfrastructure` for reusable functionality. Use or
 extend the hub implementation and pass profile-specific values as arguments.
