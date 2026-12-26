@@ -8,7 +8,7 @@
 <!-- profile:header -->
 # ✨ Jonas Heinle
 
-**Software Engineer** · 📍 Germany
+**Research Associate** · 📍 Germany
 
 > »As soon as it works, no-one calls it AI anymore.« (John McCarthy)
 <!-- /profile:header -->
@@ -52,12 +52,13 @@ Rust and C++ core and the CI that ships them.
 <!-- profile:skills -->
 | Area | Skills |
 | --- | --- |
-| **Programming Languages** | *Extensive experience in projects:* C++ · Python · Java · GLSL · C · Dart<br>*Basic knowledge and personal experience in projects:* Rust · C# · JavaScript · R · PHP · SQL · TypeScript · Pascal · Bash/Shell<br>*Basic knowledge:* Haskell · Prolog · Matlab · NoSQL · PowerShell |
+| **Programming Languages** | *Extensive experience in projects:* C++ · Python · Java · GLSL · C · Dart · Rust<br>*Basic knowledge and personal experience in projects:* C# · JavaScript · R · PHP · SQL · TypeScript · Pascal · Bash/Shell<br>*Basic knowledge:* Haskell · Prolog · Matlab · NoSQL · PowerShell |
 | **Other languages** | LaTeX · HTML · CSS · Markdown |
 | **Databases** | *Basic knowledge and personal experience in projects:* MySQL · MariaDB · SQLite · Firebase Realtime Database<br>*Basic knowledge:* PostgreSQL · Microsoft SQL Server · MongoDB |
 | **Web frameworks and technologies** | *Extensive experience in projects:* Node.js · React.js<br>*Basic knowledge and personal experience in projects:* jQuery · Express<br>*Basic knowledge:* Django · Angular |
 | **OS** | *Frequently in use and development:* Windows · Linux (mainly different debian derivatives) |
-| **Other frameworks and libraries** | .NET · NumPy · Spring · Pandas · TensorFlow · Flutter · Scikit-learn · Torch/PyTorch · Qt · Keras · Matplotlib |
+| **Frameworks and libraries** | *Extensive experience in projects:* Torch/PyTorch |
+| **Other frameworks and libraries** | .NET · NumPy · Spring · Pandas · TensorFlow · Flutter · Scikit-learn · Qt · Keras · Matplotlib |
 | **APIs** | Vulkan · OpenGL |
 | **IDEs** | Visual Studio (Code) · Eclipse · IntelliJ |
 | **Other tools** | Git · Unity 3D · npm · Docker · Raspberry Pi · Jupyter |
@@ -80,7 +81,7 @@ Rust and C++ core and the CI that ships them.
 
 <!-- profile:interests -->
 - **Hobbies:** Powerbuilding · Guitar · Politics · Philosophy
-- **Languages:** German native speaker · Schwäbisch · English level B2 · French level B1 · Latin
+- **Languages:** German native speaker · Schwäbisch · English level C1 · French level B1 · Latin
 <!-- /profile:interests -->
 
 🏋️ The gym is my reset button between sprints and debugging sessions. 🐱 Petting cats is my favorite way to decompress.
