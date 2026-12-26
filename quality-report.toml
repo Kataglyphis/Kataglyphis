@@ -1,0 +1,7 @@
+# Repo specifics for the hub's lint gates and its quality report.
+schema_version = 1
+
+# The flags of run-lint-gates.sh, for the hooks, quality-strict.yml and a call by hand.
+[lint-gates]
+ratchets = true
+code-dupes = true
