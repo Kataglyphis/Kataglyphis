@@ -1,6 +1,6 @@
 {
-    "Programming Languages (extensive experience in projects)":["C++", "Python", "Java", "GLSL", "C", "Dart"],
-    "Programming Languages (basic knowledge and personal experience in projects)": ["Rust","C#", "JavaScript", "R", "PHP", "SQL", "TypeScript", "Pascal", "Bash/Shell"],
+    "Programming Languages (extensive experience in projects)":["C++", "Python", "Java", "GLSL", "C", "Dart", "Rust"],
+    "Programming Languages (basic knowledge and personal experience in projects)": ["C#", "JavaScript", "R", "PHP", "SQL", "TypeScript", "Pascal", "Bash/Shell"],
     "Programming Languages (basic knowledge)": ["Haskell", "Prolog", "Matlab", "NoSQL", "PowerShell"],
     "Other languages":["LaTeX", "HTML", "CSS", "Markdown"],
     "Databases (basic knowledge and personal experience in projects)": ["MySQL", "MariaDB", "SQLite", "Firebase Realtime Database"],
@@ -9,11 +9,12 @@
     "Web frameworks and technologies (basic knowledge and personal experience in projects)": ["jQuery", "Express"],
     "Web frameworks and technologies (basic knowledge)": ["Django", "Angular"],
     "OS (frequently in use and development)": ["Windows", "Linux (mainly different debian derivatives)"],
-    "Other frameworks and libraries": [".NET", "NumPy", "Spring", "Pandas", "TensorFlow", "Flutter", "Scikit-learn", "Torch/PyTorch", "Qt", "Keras", "Matplotlib"],
+    "Frameworks and libraries (extensive experience in projects)": ["Torch/PyTorch"],
+    "Other frameworks and libraries": [".NET", "NumPy", "Spring", "Pandas", "TensorFlow", "Flutter", "Scikit-learn", "Qt", "Keras", "Matplotlib"],
     "APIs": ["Vulkan","OpenGL"],
     "IDEs": ["Visual Studio (Code)", "Eclipse", "IntelliJ"],
     "Other tools":["Git","Unity 3D", "npm", "Docker", "Raspberry Pi", "Jupyter"],
-    "Languages": ["German native speaker", "Schwäbisch", "English level B2", "French level B1", "Latin"],
+    "Languages": ["German native speaker", "Schwäbisch", "English level C1", "French level B1", "Latin"],
     "Hobbies": ["Powerbuilding", "Guitar", "Politics", "Philosophy"],
     "Driving license": ["Class B", "Class L", "Class AM"],
     "Other licenses": ["Chainsaw"]
